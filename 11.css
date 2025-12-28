@@ -1,0 +1,32 @@
+
+.action-bar {
+    text-align: right;
+    margin-bottom: 20px;
+    
+    position: relative; 
+    z-index: 10;
+}
+
+.download-button {
+    background-color: #007bff; 
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1em;
+    font-family: 'Arial', sans-serif;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+
+.download-button:hover {
+    background-color: #0056b3; 
+}
+
+
+@media print {
+    .action-bar, .download-button {
+        display: none !important;
+    }
+}

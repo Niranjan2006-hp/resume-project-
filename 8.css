@@ -1,0 +1,59 @@
+
+body {
+   
+    font-family: 'Times New Roman', serif;
+    max-width: 950px; 
+    line-height: 1.5;
+}
+
+header h1 {
+    font-size: 2.5em;
+    color: #000; 
+}
+
+header .subtitle {
+    color: #1f3a5f; 
+}
+
+
+.resume-body {
+    display: block; 
+    margin-top: 10px;
+}
+
+.left-column {
+    background-color: transparent; 
+    color: #333;
+    padding: 0;
+    border-radius: 0;
+}
+.left-column h2, .left-column dt, .left-column p, .left-column a {
+    color: #333;
+}
+
+
+.right-column section, section {
+    box-shadow: none; 
+    border-left: none; 
+    background-color: white; 
+    padding: 10px 0; 
+    margin-bottom: 5px;
+}
+
+
+section h2 {
+    color: #1f3a5f; 
+    border-bottom: 2px solid #1f3a5f; 
+    margin-top: 25px;
+    margin-bottom: 10px;
+    font-size: 1.5em;
+}
+
+
+.citation {
+    font-style: normal; 
+    color: #555;
+    margin-top: -8px;
+    margin-bottom: 10px;
+    font-size: 0.9em; 
+}

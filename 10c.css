@@ -1,0 +1,41 @@
+/* To use this style, set: <body class="professional-style"> */
+
+.professional-style body {
+    font-family: 'Times New Roman', serif;
+    max-width: 900px;
+    line-height: 1.6;
+    background-color: #fff;
+    display: grid !important;
+    grid-template-columns: 1.2fr 3fr; 
+    gap: 30px;
+}
+
+.professional-style header {
+    grid-column: 1 / -1;
+}
+
+.professional-style .resume-body {
+    display: contents;
+}
+
+.professional-style .left-column {
+    background-color: #f7f7f7 !important; 
+    padding: 15px;
+    border-right: 1px solid #ddd;
+    color: #333 !important;
+}
+
+.professional-style .right-column section {
+    background-color: white !important;
+    box-shadow: none !important;
+    border-left: none !important;
+    padding: 0;
+    margin-bottom: 20px;
+}
+
+.professional-style section h2 {
+    color: #1f3a5f !important;
+    border-bottom: 2px solid #1f3a5f !important;
+    font-family: 'Arial', sans-serif; 
+    text-transform: uppercase;
+}

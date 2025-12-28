@@ -1,0 +1,65 @@
+
+body {
+    font-family: 'Verdana', 'Arial', sans-serif;
+    line-height: 1.6; 
+    margin: 40px auto;
+    max-width: 800px; 
+    padding: 20px;
+    background-color: #f7f9fc; 
+    color: #333;
+}
+
+
+section h2 {
+    font-size: 1.8em;
+    color: #007bff; 
+    border-bottom: 3px solid #007bff; 
+    padding-bottom: 5px;
+    margin-top: 30px;
+    margin-bottom: 15px;
+}
+
+header h1 {
+    font-size: 2.5em;
+    margin-bottom: 0.1em;
+    color: #1f3a5f; 
+}
+
+header .subtitle {
+    font-size: 1.1em;
+    margin-top: 0;
+    margin-bottom: 1.5em;
+    color: #555;
+}
+
+
+.item h3 {
+    font-size: 1.3em;
+    color: #34495e;
+    margin-bottom: 2px;
+}
+
+.item .detail {
+    font-style: italic;
+    color: #7f8c8d;
+    margin-top: 0;
+    margin-bottom: 5px;
+}
+
+
+.skills-list {
+    list-style: none; 
+    padding: 0;
+    display: flex;
+    flex-wrap: wrap; 
+}
+
+.skills-list li {
+    background-color: #e6f0ff; 
+    color: #007bff;
+    padding: 6px 12px;
+    margin-right: 10px;
+    margin-bottom: 10px;
+    border-radius: 4px;
+    font-weight: bold;
+}

@@ -1,0 +1,43 @@
+/* To use this style, set: <body class="minimalist-style"> */
+.minimalist-style body {
+    background-color: white !important;
+    color: #1a1a1a !important; 
+    font-family: 'Arial', sans-serif; 
+    max-width: 800px;
+    display: block !important; 
+}
+
+.minimalist-style header h1 {
+    color: #000 !important;
+    font-weight: 300; 
+}
+
+.minimalist-style header .subtitle {
+    color: #555 !important;
+}
+
+
+.minimalist-style .left-column, 
+.minimalist-style .right-column,
+.minimalist-style section {
+    background-color: transparent !important;
+    box-shadow: none !important;
+    border: none !important;
+    padding: 10px 0;
+    margin-bottom: 0; 
+}
+
+
+.minimalist-style section h2 {
+    color: #1a1a1a !important;
+    border-bottom: 1px solid #ddd !important; 
+    padding-bottom: 5px;
+    margin-top: 20px;
+    margin-bottom: 15px;
+    font-weight: bold;
+}
+
+
+.minimalist-style .left-column {
+    border-right: none !important;
+}

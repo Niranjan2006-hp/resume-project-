@@ -1,0 +1,82 @@
+/* To use this style, set: <body class="designer-theme"> */
+
+.designer-theme body {
+  
+    font-family: 'Montserrat', sans-serif; 
+    line-height: 1.5;
+    background-color: #f7f7f7; 
+    color: #333;
+    max-width: 1050px;
+    
+   
+    display: grid !important;
+    grid-template-columns: 1.2fr 3fr; 
+    gap: 40px;
+}
+
+.designer-theme header {
+    grid-column: 1 / -1; 
+    text-align: left !important;
+    padding-bottom: 5px;
+    margin-bottom: 20px;
+    border-bottom: 5px solid #ff5722; 
+}
+
+.designer-theme header h1 {
+    font-size: 3.2em;
+    color: #1a1a1a !important; 
+    letter-spacing: 2px;
+}
+.designer-theme header .subtitle {
+    color: #ff5722 !important; 
+    font-weight: bold;
+}
+
+
+.designer-theme .left-column {
+    background-color: #1a1a1a !important; 
+    color: white !important;
+    padding: 30px 20px;
+    border-radius: 0;
+    border-right: none !important;
+    box-shadow: 5px 0 10px rgba(0, 0, 0, 0.2); 
+}
+
+.designer-theme .left-column h2, 
+.designer-theme .left-column dt, 
+.designer-theme .left-column p,
+.designer-theme .left-column a {
+    color: #bdbdbd !important; 
+    border-bottom-color: #ff5722 !important; 
+}
+
+
+.designer-theme .right-column section {
+    background-color: white !important;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1) !important;
+    border-left: 5px solid #ff5722 !important; 
+    border-radius: 4px;
+    padding: 20px;
+    margin-bottom: 25px;
+}
+
+.designer-theme section h2 {
+    color: #333 !important;
+    border-bottom: 2px solid #ff5722 !important; 
+    text-transform: capitalize;
+    font-weight: 600;
+}
+
+
+.designer-theme .skills-list li {
+    background-color: #ff5722 !important;
+    color: white !important;
+    border-radius: 15px 0 15px 0 !important; }
+
+
+@media (max-width: 650px) {
+    .designer-theme .left-column {
+        box-shadow: 0 5px 10px rgba(0, 0, 0, 0.2) !important;
+        grid-column: 1 / -1; 
+    }
+}
